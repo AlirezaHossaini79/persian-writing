@@ -14,7 +14,7 @@ description: >
   like فارسی, Farsi, Persian, Iran, RTL, راست‌چین, نیم‌فاصله, ویرایش, مقاله,
   پایان‌نامه, سئو, کپشن, Vazirmatn — even if the user never mentions this skill.
 metadata:
-  version: 1.4.0
+  version: 1.4.1
 license: MIT (bundled fonts under SIL OFL)
 compatibility: >
   Any agent that reads Markdown skills (Claude, Claude Code, Cursor, Codex,
@@ -72,6 +72,16 @@ documents. If another active skill or the user specifies particular fonts or
 colors, those win on aesthetics; this skill still governs RTL mechanics and
 orthography. This skill itself is brand-neutral: colors in the code examples are
 placeholders, and Vazirmatn is just the default font, not a requirement.
+
+## Persian chat and Markdown
+
+For commentary, final answers, and chat handoffs, apply the chat procedure in
+§9 of `references/orthography.md` before sending. Start each prose block in
+Persian and split dense mixed-direction sentences into separate rules or steps.
+Keep copyable commands and identifier lists in clean fenced blocks. Backticks
+style inline code but do not by themselves guarantee bidi isolation. Check
+the actual prose for token order, punctuation, and copyability even when the
+orthography linter passes.
 
 ## Writing: the five-second summary
 

@@ -19,6 +19,24 @@ package, for any AI that can read Markdown.
 
 ![Sample output: fully RTL Persian proposal, Vazirmatn, verified](docs/preview.png)
 
+## What's new in this fork
+
+Version 1.4.1 adds guidance for mixed Persian–English chat and Markdown.
+It uses short Persian paragraphs and list items, preserves the order of inline
+paths and endpoints with Unicode direction isolates, and keeps copyable
+commands and identifiers free of direction controls. The same guidance is
+included in the [single-file edition](universal/persian-writing-universal.md).
+
+This fork builds on version 1.4.0 of the original
+[ali2000hos/persian-writing](https://github.com/ali2000hos/persian-writing) project.
+
+To install this fork for Codex in a fresh skill directory, run the following
+command.
+
+```bash
+git clone https://github.com/AlirezaHossaini79/persian-writing.git ~/.codex/skills/persian-writing
+```
+
 ## What it does
 
 | Layer | Coverage |
@@ -92,6 +110,8 @@ After editing SKILL.md or references, regenerate the single-file edition:
 
 ## Version history
 
+- **1.4.1** — fork update with right-to-left guidance for mixed Persian–English
+  chat, Markdown, inline code, and copyable technical content.
 - **1.4.0** — source-faithful academic paraphrase. Rewriting a paper into a
   thesis chapter now follows one rule: change wording and structure only. No
   inference or bridging link is added, nothing is dropped, and every qualifier
